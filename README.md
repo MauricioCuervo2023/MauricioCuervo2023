@@ -16,7 +16,7 @@ Soy analista y desarrollador de software impulsado por una convicción clara: la
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Mauricio&limit=5&theme=prussian&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=Mauricio Cuervo&limit=5&theme=prussian&combine_all_yearly_contributions=true)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Mauricio&icon=0&color=0)](https://visitcount.itsvg.in)
